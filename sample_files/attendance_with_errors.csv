@@ -1,0 +1,11 @@
+emp_code,date,status,late_count,check_in,check_out,overtime_minutes,remarks
+EMP001,2026-11-28,P,0,09:00,18:00,0,valid row
+EMP999,2026-11-28,P,0,,,0,unknown employee
+EMP002,2026-11-28,XX,0,,,0,bad status
+EMP002,2026-13-45,P,0,,,0,bad date
+EMP003,2099-01-01,P,0,,,0,future date
+EMP004,2026-11-28,P,0,09:00,18:00,0,valid row
+EMP004,2026-11-28,P,0,09:00,18:00,0,duplicate inside the file
+EMP001,2026-11-21,P,0,,,0,already in the database (clean file)
+EMP005,2026-11-28,P,0,25:99,18:00,0,bad time
+EMP005,2026-11-29,WO,0,,,0,valid row

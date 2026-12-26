@@ -1,0 +1,7 @@
+emp_code,aadhar_id,full_name,birth_date,gender,contact_primary,contact_secondary,email_id,address,dep_id,designation_id,reporting_manager_code,employment_type,work_location,emp_status,first_working_day,base_gross_salary,basic_salary
+EMP044,561167489235,Valid Person,2000-05-05,MALE,9812345604,,valid.person@company.com,Mumbai,6,12,EMP007,FULL_TIME,Head Office,PROBATION,2026-11-23,13000,6500
+EMP001,671278590346,Existing Code,2000-05-05,MALE,9812345605,,existing.code@company.com,Mumbai,6,12,,,,,2026-11-23,13000,6500
+EMP045,12345,Bad Aadhaar,2000-05-05,MALE,9812345606,,bad.aadhaar@company.com,Mumbai,6,12,,,,,2026-11-23,13000,6500
+EMP046,781389601457,Bad Department,2000-05-05,MALE,9812345607,,bad.dept@company.com,Mumbai,99,12,,,,,2026-11-23,13000,6500
+EMP047,891490712568,Basic Above Gross,2000-05-05,MALE,9812345608,,basic.gross@company.com,Mumbai,6,12,,,,,2026-11-23,10000,12000
+EMP048,901501823679,Same Email,2000-05-05,MALE,9812345609,,pankaj.shigvan@company.com,Mumbai,6,12,EMP999,,,,2026-11-23,13000,6500

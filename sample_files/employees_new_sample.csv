@@ -1,0 +1,4 @@
+emp_code,aadhar_id,full_name,birth_date,gender,contact_primary,contact_secondary,email_id,address,dep_id,designation_id,reporting_manager_code,employment_type,work_location,emp_status,first_working_day,base_gross_salary,basic_salary
+EMP041,291834756102,Rutuja Salunkhe,2002-04-17,FEMALE,9812345601,,rutuja.salunkhe@company.com,"Vasai West, Maharashtra",6,12,EMP007,FULL_TIME,Head Office,PROBATION,2026-11-23,13000,6500
+EMP042,381945267013,Mohit Gawand,2001-09-03,MALE,9812345602,9812345699,mohit.gawand@company.com,"Virar East, Maharashtra",7,12,EMP008,FULL_TIME,Head Office,PROBATION,2026-11-23,13500,6750
+EMP043,471056378124,Sana Pathan,2003-01-26,FEMALE,9812345603,,sana.pathan@company.com,"Nalasopara West, Maharashtra",8,12,EMP006,FULL_TIME,Head Office,PROBATION,2026-11-23,12500,6250
